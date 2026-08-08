@@ -35,39 +35,174 @@
 <meta name="twitter:description" content="A restored stone house in a quiet valley in Monterenzio. Sleeps 6. Rated 4.91/5 on Airbnb and 9.8/10 on Booking.com.">
 <meta name="twitter:image" content="https://calamma.com/images/og-image.jpg">
 <meta name="twitter:image:alt" content="Aerial view of Ca'Lamma stone farmhouse at sunset, surrounded by wooded hills near Bologna">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300&family=Inter:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300&family=Inter:wght@300;400;500&display=swap"></noscript>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LodgingBusiness",
-  "name": "Ca'Lamma",
-  "description": "A restored stone house in a quiet valley in Monterenzio, on the hills near Bologna. Sleeps 6, 2 bedrooms.",
-  "url": "https://calamma.com/",
-  "image": "https://calamma.com/images/hero-drone.jpg",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Monterenzio",
-    "addressRegion": "Emilia-Romagna",
-    "addressCountry": "IT"
-  },
-  "amenityFeature": [
-    {"@type": "LocationFeatureSpecification", "name": "Wi-Fi"},
-    {"@type": "LocationFeatureSpecification", "name": "Air conditioning"},
-    {"@type": "LocationFeatureSpecification", "name": "Private garden"},
-    {"@type": "LocationFeatureSpecification", "name": "Free parking"}
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.91",
-    "bestRating": "5",
-    "reviewCount": "44"
-  }
+  "@graph": [
+    {
+      "@type": ["LodgingBusiness", "VacationRental"],
+      "@id": "https://calamma.com/#lodging",
+      "name": "Ca'Lamma",
+      "description": "A restored stone house in a quiet woodland valley in Monterenzio, on the Apennine hills south of Bologna. Sleeps 6 across 2 double bedrooms plus a double sofa bed, with 2 bathrooms, a private garden and a vine-covered pergola.",
+      "url": "https://calamma.com/",
+      "identifier": "IT037041C296C4HLPJ",
+      "image": [
+        "https://calamma.com/images/hero-drone.jpg",
+        "https://calamma.com/images/house-front.jpg",
+        "https://calamma.com/images/living-room.jpg",
+        "https://calamma.com/images/gazebo-dining.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Monterenzio",
+        "addressRegion": "Emilia-Romagna",
+        "addressCountry": "IT"
+      },
+      "containedInPlace": {
+        "@type": "Place",
+        "name": "Bologna Apennines, Emilia-Romagna, Italy"
+      },
+      "sameAs": [
+        "https://www.airbnb.com/rooms/3348182",
+        "https://www.booking.com/hotel/it/ca-lamma-charming-stone-house-in-a-quiet-valley.html"
+      ],
+      "numberOfRooms": 2,
+      "containsPlace": {
+        "@type": "Accommodation",
+        "name": "Ca'Lamma — the whole house",
+        "numberOfBedrooms": 2,
+        "numberOfBathroomsTotal": 2,
+        "bed": [
+          {"@type": "BedDetails", "typeOfBed": "Double", "numberOfBeds": 2},
+          {"@type": "BedDetails", "typeOfBed": "Sofa Bed", "numberOfBeds": 1}
+        ],
+        "occupancy": {
+          "@type": "QuantitativeValue",
+          "maxValue": 6,
+          "unitText": "guests"
+        }
+      },
+      "amenityFeature": [
+        {"@type": "LocationFeatureSpecification", "name": "Starlink Wi-Fi", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Dedicated workspace", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Naturally cool thick stone walls", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Wood-burning stove", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Fully equipped kitchen", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Washing machine", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Television", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Free parking (4 spaces)", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Private garden", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Outdoor dining under a vine pergola", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Table tennis", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Toddler beds available", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Solar-powered hot water", "value": true}
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.91",
+        "bestRating": "5",
+        "reviewCount": "44",
+        "author": {"@type": "Organization", "name": "Airbnb"}
+      },
+      "review": {
+        "@type": "Review",
+        "reviewBody": "Such a great place for a nice get away",
+        "author": {"@type": "Person", "name": "Anne"},
+        "publisher": {"@type": "Organization", "name": "Airbnb"}
+      },
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "target": "https://www.airbnb.com/rooms/3348182",
+        "result": {"@type": "LodgingReservation", "name": "Book a stay at Ca'Lamma"}
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://calamma.com/#website",
+      "url": "https://calamma.com/",
+      "name": "Ca'Lamma",
+      "inLanguage": "en",
+      "about": {"@id": "https://calamma.com/#lodging"}
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://calamma.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many guests can Ca'Lamma sleep?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Up to six. There are two double bedrooms upstairs plus a cosy mini living room with a double sofa bed for two more, and two bathrooms with showers — one on each floor. Toddler beds are available on request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where exactly is Ca'Lamma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In a quiet woodland valley in Monterenzio, in the Apennine hills south of Bologna, in the Emilia-Romagna region of Italy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far is it from Bologna, Florence and Venice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bologna is about 40 minutes away by car, Florence about 1 h 15, the Adriatic coast about 1 h 30 and Venice about 2 hours. Swimming pools are 5 minutes away, tennis and horse riding 2–3 km, and spa resorts about 30 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there Wi-Fi, and can I work remotely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The house has fast Starlink Wi-Fi and a dedicated workspace, so it is well suited to remote working."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there parking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — free private driveway parking for up to four cars. A car is recommended, as the house sits in a rural valley."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the house stay cool in summer, and how is it heated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no air conditioning, and none is needed: the thick stone walls keep the interiors naturally cool through the summer. For winter days there is a wood-burning stove, plus solar-powered hot water."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is there to do nearby?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hiking straight from the door, river swimming, and al fresco dining under the vine pergola, with table tennis on site. Nearby are swimming pools, tennis courts, horse riding, spa resorts and local museums, plus day trips to Bologna, Florence and Venice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is it open, and how do I book?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ca'Lamma is available year-round and can be booked on Airbnb or on Booking.com. It is rated 4.91/5 on Airbnb across 44 reviews and 9.8/10 on Booking.com."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 <style>
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/fraunces.woff2) format('woff2')}@font-face{font-family:'Fraunces';font-style:italic;font-weight:300 700;font-display:swap;src:url(fonts/fraunces-italic.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/inter.woff2) format('woff2')}
   :root{
     --bg:#fbfaf7;
     --panel:#f2f1ea;
@@ -218,6 +353,13 @@
   .dist li{display:flex;justify-content:space-between;gap:1rem;padding:.75rem 0;border-bottom:1px solid var(--line);font-size:.96rem}
   .dist li span:last-child{color:var(--green);white-space:nowrap}
 
+  /* FAQ */
+  .faq{background:var(--panel)}
+  .faq-list{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem 3.2rem;margin-top:2.4rem}
+  @media(max-width:880px){.faq-list{grid-template-columns:1fr;gap:1.8rem}}
+  .faq-list dt{font-family:'Fraunces',serif;font-size:1.15rem;color:var(--ink);margin-bottom:.35rem}
+  .faq-list dd{font-size:.96rem;color:var(--soft)}
+
   /* REVIEWS */
   .review-band{text-align:center}
   .scores{display:flex;justify-content:center;gap:4.5rem;flex-wrap:wrap;margin-bottom:1rem}
@@ -241,6 +383,8 @@
 
   footer{background:#16241d;color:#93a297;padding:3rem 5vw;text-align:center;font-size:.84rem}
   footer .brand{font-family:'Fraunces',serif;font-size:1.6rem;color:#fff;display:block;margin-bottom:.6rem}
+  /* dimmer than the line above but still ≥4.5:1 on #16241d — opacity here failed WCAG AA */
+  footer .reg{margin-top:.6rem;color:#8b998f}
 
   /* LIGHTBOX */
   #lightbox{position:fixed;inset:0;background:rgba(12,20,15,.94);display:none;align-items:center;justify-content:center;z-index:100;cursor:zoom-out}
@@ -291,9 +435,9 @@
 
 <header class="hero" id="top">
   <picture class="hero-media">
-    <source type="image/avif" srcset="images/hero-drone.avif">
-    <source type="image/webp" srcset="images/hero-drone.webp">
-    <img src="images/hero-drone.jpg" width="1600" height="900" alt="" fetchpriority="high" decoding="async">
+    <source type="image/avif" srcset="images/hero-drone-640.avif 640w, images/hero-drone-1024.avif 1024w, images/hero-drone-1280.avif 1280w, images/hero-drone.avif 1600w" sizes="100vw">
+    <source type="image/webp" srcset="images/hero-drone-640.webp 640w, images/hero-drone-1024.webp 1024w, images/hero-drone-1280.webp 1280w, images/hero-drone.webp 1600w" sizes="100vw">
+    <img src="images/hero-drone.jpg" srcset="images/hero-drone-640.jpg 640w, images/hero-drone-1024.jpg 1024w, images/hero-drone-1280.jpg 1280w, images/hero-drone.jpg 1600w" sizes="100vw" width="1600" height="900" alt="" fetchpriority="high" decoding="async">
   </picture>
   <div class="hero-inner">
     <p class="kicker">Monterenzio · Bologna Apennines · Italy</p>
@@ -324,9 +468,9 @@
       </div>
     </div>
     <picture>
-          <source type="image/avif" srcset="images/house-front.avif">
-          <source type="image/webp" srcset="images/house-front.webp">
-          <img src="images/house-front.jpg" width="960" height="430" loading="lazy" decoding="async" alt="The stone facade of Ca'Lamma with wooden shutters and flowering garden">
+          <source type="image/avif" srcset="images/house-front-480.avif 480w, images/house-front.avif 960w" sizes="(max-width:880px) 90vw, 512px">
+          <source type="image/webp" srcset="images/house-front-480.webp 480w, images/house-front.webp 960w" sizes="(max-width:880px) 90vw, 512px">
+          <img src="images/house-front.jpg" srcset="images/house-front-480.jpg 480w, images/house-front.jpg 960w" sizes="(max-width:880px) 90vw, 512px" width="960" height="430" loading="lazy" decoding="async" alt="The stone facade of Ca'Lamma with wooden shutters and flowering garden">
         </picture>
   </div>
 </section>
@@ -338,9 +482,9 @@
     <div class="cards">
       <div class="card">
         <picture>
-          <source type="image/avif" srcset="images/living-room.avif">
-          <source type="image/webp" srcset="images/living-room.webp">
-          <img src="images/living-room.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Open-plan living area with sofas and terracotta floors">
+          <source type="image/avif" srcset="images/living-room-480.avif 480w, images/living-room.avif 960w" sizes="(max-width:880px) 90vw, 364px">
+          <source type="image/webp" srcset="images/living-room-480.webp 480w, images/living-room.webp 960w" sizes="(max-width:880px) 90vw, 364px">
+          <img src="images/living-room.jpg" srcset="images/living-room-480.jpg 480w, images/living-room.jpg 960w" sizes="(max-width:880px) 90vw, 364px" width="960" height="720" loading="lazy" decoding="async" alt="Open-plan living area with sofas and terracotta floors">
         </picture>
         <div class="pad">
           <h3>Living &amp; kitchen</h3>
@@ -349,9 +493,9 @@
       </div>
       <div class="card">
         <picture>
-          <source type="image/avif" srcset="images/bedroom-1.avif">
-          <source type="image/webp" srcset="images/bedroom-1.webp">
-          <img src="images/bedroom-1.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Double bedroom overlooking the woods">
+          <source type="image/avif" srcset="images/bedroom-1-480.avif 480w, images/bedroom-1.avif 960w" sizes="(max-width:880px) 90vw, 364px">
+          <source type="image/webp" srcset="images/bedroom-1-480.webp 480w, images/bedroom-1.webp 960w" sizes="(max-width:880px) 90vw, 364px">
+          <img src="images/bedroom-1.jpg" srcset="images/bedroom-1-480.jpg 480w, images/bedroom-1.jpg 960w" sizes="(max-width:880px) 90vw, 364px" width="960" height="720" loading="lazy" decoding="async" alt="Double bedroom overlooking the woods">
         </picture>
         <div class="pad">
           <h3>Sleeping upstairs</h3>
@@ -360,9 +504,9 @@
       </div>
       <div class="card">
         <picture>
-          <source type="image/avif" srcset="images/gazebo-dining.avif">
-          <source type="image/webp" srcset="images/gazebo-dining.webp">
-          <img src="images/gazebo-dining.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="Vine-covered iron gazebo with a table set for lunch">
+          <source type="image/avif" srcset="images/gazebo-dining-480.avif 480w, images/gazebo-dining.avif 960w" sizes="(max-width:880px) 90vw, 364px">
+          <source type="image/webp" srcset="images/gazebo-dining-480.webp 480w, images/gazebo-dining.webp 960w" sizes="(max-width:880px) 90vw, 364px">
+          <img src="images/gazebo-dining.jpg" srcset="images/gazebo-dining-480.jpg 480w, images/gazebo-dining.jpg 960w" sizes="(max-width:880px) 90vw, 364px" width="960" height="1280" loading="lazy" decoding="async" alt="Vine-covered iron gazebo with a table set for lunch">
         </picture>
         <div class="pad">
           <h3>Garden &amp; pergola</h3>
@@ -379,7 +523,7 @@
     <h2>Everything you need</h2>
     <ul>
       <li>Fast Starlink Wi-Fi &amp; dedicated workspace</li>
-      <li>Air conditioning &amp; wood stove</li>
+      <li>Wood stove &amp; naturally cool stone walls</li>
       <li>Fully equipped kitchen, espresso &amp; drip coffee</li>
       <li>Washer &amp; TV</li>
       <li>Free driveway parking (4 spaces)</li>
@@ -396,24 +540,24 @@
     <h2>Every season has its own valley</h2>
     <div class="season-grid">
       <div class="season"><picture>
-      <source type="image/avif" srcset="images/season-spring.avif">
-      <source type="image/webp" srcset="images/season-spring.webp">
-      <img src="images/season-spring.jpg" width="960" height="720" alt="The rooftop among blossoming trees in spring" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/season-spring-480.avif 480w, images/season-spring.avif 960w" sizes="(max-width:880px) 45vw, 273px">
+      <source type="image/webp" srcset="images/season-spring-480.webp 480w, images/season-spring.webp 960w" sizes="(max-width:880px) 45vw, 273px">
+      <img src="images/season-spring.jpg" srcset="images/season-spring-480.jpg 480w, images/season-spring.jpg 960w" sizes="(max-width:880px) 45vw, 273px" width="960" height="720" alt="The rooftop among blossoming trees in spring" loading="lazy" decoding="async">
     </picture><span>Spring</span></div>
       <div class="season"><picture>
-      <source type="image/avif" srcset="images/season-summer.avif">
-      <source type="image/webp" srcset="images/season-summer.webp">
-      <img src="images/season-summer.jpg" width="960" height="720" alt="The garden in full summer green with parasol" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/season-summer-480.avif 480w, images/season-summer.avif 960w" sizes="(max-width:880px) 45vw, 273px">
+      <source type="image/webp" srcset="images/season-summer-480.webp 480w, images/season-summer.webp 960w" sizes="(max-width:880px) 45vw, 273px">
+      <img src="images/season-summer.jpg" srcset="images/season-summer-480.jpg 480w, images/season-summer.jpg 960w" sizes="(max-width:880px) 45vw, 273px" width="960" height="720" alt="The garden in full summer green with parasol" loading="lazy" decoding="async">
     </picture><span>Summer</span></div>
       <div class="season"><picture>
-      <source type="image/avif" srcset="images/season-autumn.avif">
-      <source type="image/webp" srcset="images/season-autumn.webp">
-      <img src="images/season-autumn.jpg" width="960" height="720" alt="Golden autumn woods across the valley" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/season-autumn-480.avif 480w, images/season-autumn.avif 960w" sizes="(max-width:880px) 45vw, 273px">
+      <source type="image/webp" srcset="images/season-autumn-480.webp 480w, images/season-autumn.webp 960w" sizes="(max-width:880px) 45vw, 273px">
+      <img src="images/season-autumn.jpg" srcset="images/season-autumn-480.jpg 480w, images/season-autumn.jpg 960w" sizes="(max-width:880px) 45vw, 273px" width="960" height="720" alt="Golden autumn woods across the valley" loading="lazy" decoding="async">
     </picture><span>Autumn</span></div>
       <div class="season"><picture>
-      <source type="image/avif" srcset="images/season-winter.avif">
-      <source type="image/webp" srcset="images/season-winter.webp">
-      <img src="images/season-winter.jpg" width="960" height="720" alt="The hamlet under snow in winter" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/season-winter-480.avif 480w, images/season-winter.avif 960w" sizes="(max-width:880px) 45vw, 273px">
+      <source type="image/webp" srcset="images/season-winter-480.webp 480w, images/season-winter.webp 960w" sizes="(max-width:880px) 45vw, 273px">
+      <img src="images/season-winter.jpg" srcset="images/season-winter-480.jpg 480w, images/season-winter.jpg 960w" sizes="(max-width:880px) 45vw, 273px" width="960" height="720" alt="The hamlet under snow in winter" loading="lazy" decoding="async">
     </picture><span>Winter</span></div>
     </div>
   </div>
@@ -425,69 +569,69 @@
     <h2>A look around</h2>
     <div class="masonry" id="masonry">
       <picture>
-      <source type="image/avif" srcset="images/courtyard-view.avif">
-      <source type="image/webp" srcset="images/courtyard-view.webp">
-      <img src="images/courtyard-view.jpg" width="960" height="1280" alt="View of the old barn and bench from the kitchen doors" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/courtyard-view-480.avif 480w, images/courtyard-view.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/courtyard-view-480.webp 480w, images/courtyard-view.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/courtyard-view.jpg" srcset="images/courtyard-view-480.jpg 480w, images/courtyard-view.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="1280" alt="View of the old barn and bench from the kitchen doors" loading="lazy" decoding="async">
     </picture>
       <picture>
-      <source type="image/avif" srcset="images/wildflowers.avif">
-      <source type="image/webp" srcset="images/wildflowers.webp">
-      <img src="images/wildflowers.jpg" width="960" height="640" alt="Wildflower meadow with globe thistles and coneflowers" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/wildflowers-480.avif 480w, images/wildflowers.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/wildflowers-480.webp 480w, images/wildflowers.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/wildflowers.jpg" srcset="images/wildflowers-480.jpg 480w, images/wildflowers.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="640" alt="Wildflower meadow with globe thistles and coneflowers" loading="lazy" decoding="async">
     </picture>
       <picture>
-      <source type="image/avif" srcset="images/bedroom-2.avif">
-      <source type="image/webp" srcset="images/bedroom-2.webp">
-      <img src="images/bedroom-2.jpg" width="960" height="1280" alt="Bedroom with dark-red accent wall and beamed ceiling" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/bedroom-2-480.avif 480w, images/bedroom-2.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/bedroom-2-480.webp 480w, images/bedroom-2.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/bedroom-2.jpg" srcset="images/bedroom-2-480.jpg 480w, images/bedroom-2.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="1280" alt="Bedroom with dark-red accent wall and beamed ceiling" loading="lazy" decoding="async">
     </picture>
       <picture>
-      <source type="image/avif" srcset="images/kitchen.avif">
-      <source type="image/webp" srcset="images/kitchen.webp">
-      <img src="images/kitchen.jpg" width="960" height="720" alt="Kitchen with dining table" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/kitchen-480.avif 480w, images/kitchen.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/kitchen-480.webp 480w, images/kitchen.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/kitchen.jpg" srcset="images/kitchen-480.jpg 480w, images/kitchen.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="720" alt="Kitchen with dining table" loading="lazy" decoding="async">
     </picture>
       <picture>
-      <source type="image/avif" srcset="images/entrance-hall.avif">
-      <source type="image/webp" srcset="images/entrance-hall.webp">
-      <img src="images/entrance-hall.jpg" width="960" height="1280" alt="Entrance hall with staircase and round window" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/entrance-hall-480.avif 480w, images/entrance-hall.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/entrance-hall-480.webp 480w, images/entrance-hall.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/entrance-hall.jpg" srcset="images/entrance-hall-480.jpg 480w, images/entrance-hall.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="1280" alt="Entrance hall with staircase and round window" loading="lazy" decoding="async">
     </picture>
       <picture>
-      <source type="image/avif" srcset="images/vine-pergola.avif">
-      <source type="image/webp" srcset="images/vine-pergola.webp">
-      <img src="images/vine-pergola.jpg" width="960" height="720" alt="Grape vine canopy over the iron pergola" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/vine-pergola-480.avif 480w, images/vine-pergola.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/vine-pergola-480.webp 480w, images/vine-pergola.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/vine-pergola.jpg" srcset="images/vine-pergola-480.jpg 480w, images/vine-pergola.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="720" alt="Grape vine canopy over the iron pergola" loading="lazy" decoding="async">
     </picture>
       <picture>
-      <source type="image/avif" srcset="images/garden-yarrow.avif">
-      <source type="image/webp" srcset="images/garden-yarrow.webp">
-      <img src="images/garden-yarrow.jpg" width="960" height="960" alt="Yellow yarrow flowers against the stone wall" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/garden-yarrow-480.avif 480w, images/garden-yarrow.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/garden-yarrow-480.webp 480w, images/garden-yarrow.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/garden-yarrow.jpg" srcset="images/garden-yarrow-480.jpg 480w, images/garden-yarrow.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="960" alt="Yellow yarrow flowers against the stone wall" loading="lazy" decoding="async">
     </picture>
       <picture>
-      <source type="image/avif" srcset="images/bathroom-blue.avif">
-      <source type="image/webp" srcset="images/bathroom-blue.webp">
-      <img src="images/bathroom-blue.jpg" width="960" height="1280" alt="Bathroom with blue tiled shower" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/bathroom-blue-480.avif 480w, images/bathroom-blue.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/bathroom-blue-480.webp 480w, images/bathroom-blue.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/bathroom-blue.jpg" srcset="images/bathroom-blue-480.jpg 480w, images/bathroom-blue.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="1280" alt="Bathroom with blue tiled shower" loading="lazy" decoding="async">
     </picture>
       <picture>
-      <source type="image/avif" srcset="images/garden-path.avif">
-      <source type="image/webp" srcset="images/garden-path.webp">
-      <img src="images/garden-path.jpg" width="960" height="1280" alt="Garden path to the old stone shed" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/garden-path-480.avif 480w, images/garden-path.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/garden-path-480.webp 480w, images/garden-path.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/garden-path.jpg" srcset="images/garden-path-480.jpg 480w, images/garden-path.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="1280" alt="Garden path to the old stone shed" loading="lazy" decoding="async">
     </picture>
       <picture>
-      <source type="image/avif" srcset="images/table-tennis.avif">
-      <source type="image/webp" srcset="images/table-tennis.webp">
-      <img src="images/table-tennis.jpg" width="960" height="1280" alt="Table tennis in the garden" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/table-tennis-480.avif 480w, images/table-tennis.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/table-tennis-480.webp 480w, images/table-tennis.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/table-tennis.jpg" srcset="images/table-tennis-480.jpg 480w, images/table-tennis.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="1280" alt="Table tennis in the garden" loading="lazy" decoding="async">
     </picture>
       <picture>
-      <source type="image/avif" srcset="images/bathroom-green.avif">
-      <source type="image/webp" srcset="images/bathroom-green.webp">
-      <img src="images/bathroom-green.jpg" width="960" height="1280" alt="Upstairs bathroom with green tiles" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/bathroom-green-480.avif 480w, images/bathroom-green.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/bathroom-green-480.webp 480w, images/bathroom-green.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/bathroom-green.jpg" srcset="images/bathroom-green-480.jpg 480w, images/bathroom-green.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="1280" alt="Upstairs bathroom with green tiles" loading="lazy" decoding="async">
     </picture>
       <picture>
-      <source type="image/avif" srcset="images/ivy-house.avif">
-      <source type="image/webp" srcset="images/ivy-house.webp">
-      <img src="images/ivy-house.jpg" width="960" height="1280" alt="The ivy-clad house seen from above" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/ivy-house-480.avif 480w, images/ivy-house.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/ivy-house-480.webp 480w, images/ivy-house.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/ivy-house.jpg" srcset="images/ivy-house-480.jpg 480w, images/ivy-house.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="1280" alt="The ivy-clad house seen from above" loading="lazy" decoding="async">
     </picture>
       <picture>
-      <source type="image/avif" srcset="images/wild-garden.avif">
-      <source type="image/webp" srcset="images/wild-garden.webp">
-      <img src="images/wild-garden.jpg" width="960" height="720" alt="The house across the wild garden" loading="lazy" decoding="async">
+      <source type="image/avif" srcset="images/wild-garden-480.avif 480w, images/wild-garden.avif 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <source type="image/webp" srcset="images/wild-garden-480.webp 480w, images/wild-garden.webp 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px">
+      <img src="images/wild-garden.jpg" srcset="images/wild-garden-480.jpg 480w, images/wild-garden.jpg 960w" sizes="(max-width:560px) 90vw, (max-width:880px) 45vw, 372px" width="960" height="720" alt="The house across the wild garden" loading="lazy" decoding="async">
     </picture>
     </div>
   </div>
@@ -510,6 +654,47 @@
         <li><span>Venice</span><span>~2 h</span></li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="narrow">
+    <p class="kicker">Good to know</p>
+    <h2>Common questions</h2>
+    <dl class="faq-list">
+      <div>
+        <dt>How many guests can Ca'Lamma sleep?</dt>
+        <dd>Up to six. There are two double bedrooms upstairs plus a cosy mini living room with a double sofa bed for two more, and two bathrooms with showers — one on each floor. Toddler beds are available on request.</dd>
+      </div>
+      <div>
+        <dt>Where exactly is Ca'Lamma?</dt>
+        <dd>In a quiet woodland valley in Monterenzio, in the Apennine hills south of Bologna, in the Emilia-Romagna region of Italy.</dd>
+      </div>
+      <div>
+        <dt>How far is it from Bologna, Florence and Venice?</dt>
+        <dd>Bologna is about 40 minutes away by car, Florence about 1 h 15, the Adriatic coast about 1 h 30 and Venice about 2 hours. Swimming pools are 5 minutes away, tennis and horse riding 2–3 km, and spa resorts about 30 minutes.</dd>
+      </div>
+      <div>
+        <dt>Is there Wi-Fi, and can I work remotely?</dt>
+        <dd>Yes. The house has fast Starlink Wi-Fi and a dedicated workspace, so it is well suited to remote working.</dd>
+      </div>
+      <div>
+        <dt>Is there parking?</dt>
+        <dd>Yes — free private driveway parking for up to four cars. A car is recommended, as the house sits in a rural valley.</dd>
+      </div>
+      <div>
+        <dt>How does the house stay cool in summer, and how is it heated?</dt>
+        <dd>There is no air conditioning, and none is needed: the thick stone walls keep the interiors naturally cool through the summer. For winter days there is a wood-burning stove, plus solar-powered hot water.</dd>
+      </div>
+      <div>
+        <dt>What is there to do nearby?</dt>
+        <dd>Hiking straight from the door, river swimming, and al fresco dining under the vine pergola, with table tennis on site. Nearby are swimming pools, tennis courts, horse riding, spa resorts and local museums, plus day trips to Bologna, Florence and Venice.</dd>
+      </div>
+      <div>
+        <dt>When is it open, and how do I book?</dt>
+        <dd>Ca'Lamma is available year-round and can be booked on <a href="https://www.airbnb.com/rooms/3348182" target="_blank" rel="noopener">Airbnb</a> or on <a href="https://www.booking.com/hotel/it/ca-lamma-charming-stone-house-in-a-quiet-valley.html" target="_blank" rel="noopener">Booking.com</a>. It is rated 4.91/5 on Airbnb across 44 reviews and 9.8/10 on Booking.com.</dd>
+      </div>
+    </dl>
   </div>
 </section>
 
@@ -550,7 +735,7 @@
 <footer>
   <span class="brand">Ca'Lamma</span>
   <p>Monterenzio · Emilia-Romagna · Italy</p>
-  <p style="margin-top:.6rem;opacity:.7">Registration IT037041C296C4HLPJ · © <span id="yr"></span> Ca'Lamma</p>
+  <p class="reg">Registration IT037041C296C4HLPJ · © <span id="yr"></span> Ca'Lamma</p>
 </footer>
 
 <div id="lightbox" role="dialog" aria-label="Enlarged photo" aria-hidden="true"><img src="" alt=""></div>
@@ -568,7 +753,8 @@
   var lb = document.getElementById('lightbox');
   function openLightbox(img){
     var full = lb.querySelector('img');
-    full.src = img.currentSrc;
+    // keep the format the browser negotiated, but jump to the full-width variant
+    full.src = (img.currentSrc || img.src).replace(/-480(\.\w+)$/, '$1');
     full.alt = img.alt;
     lb.classList.add('open');
     lb.setAttribute('aria-hidden','false');
